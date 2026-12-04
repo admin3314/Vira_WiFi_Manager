@@ -1,5 +1,3 @@
-# ViraWM – Advanced WiFi Manager for ESP8266
-
 <div align="center"> <h1> 🚀 ViraWM – Advanced WiFi Manager for ESP8266 </h1></div>
 <br>
 <p align="center">
@@ -280,9 +278,12 @@ Designed for long-running IoT and embedded systems
 
 ## 📜 License
 
-MIT License
+This project is licensed under the MIT License.
 
-This project is released under a commercial-friendly custom license by ViraMedar.
+ViraWM is based on the original WiFiManager project by tzapu.
+Original copyright and license notices are preserved.
+
+Copyright (c) 2026 Mostafa MirMousavi (ViraMedar).
 
 ---
 
